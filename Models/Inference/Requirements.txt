@@ -1,0 +1,22 @@
+fastai
+streamlit
+matplotlib
+Pillow
+langchain
+langchain-google-genai
+google-generativeai
+torch
+torchvision
+python-multipart
+fastapi
+uvicorn
+git clone https://github.com/your-username/your-repository.git
+cd your-repository
+# Create and activate virtual environment
+python -m venv venv  
+source venv/bin/activate  # Use venv\Scripts\activate for Windows
+# Install dependencies
+pip install -r Requirements.txt  
+
+# Run the application
+streamlit run App1.py  

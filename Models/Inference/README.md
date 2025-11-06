@@ -1,0 +1,1 @@
+echo "# lumpy-skin-disease" >> README.md
